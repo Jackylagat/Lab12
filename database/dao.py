@@ -63,7 +63,7 @@ class DAO:
                 else:
                     continue
 
-                peso = row['distanza'] * fattore_strada
+                peso = float(row['distanza']) * fattore_strada
                 result.append((row['id_magazzino1'], row['id_magazzino2'], peso))
 
         except Exception as e:
