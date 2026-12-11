@@ -34,6 +34,7 @@ class DAO:
         return result
 
 
+
     @staticmethod
     def get_rotta(anno):
         cnx = DBConnect.get_connection()

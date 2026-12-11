@@ -34,6 +34,8 @@ class Controller:
             self._view.lista_visualizzazione_1.controls.append(ft.Text(f"Peso min: {min_p:.2f}, Peso max: {max_p:.2f}"))
         self._view.page.update()
 
+
+
     def handle_conta_archi(self, e):
         """Callback per il pulsante 'Conta Archi'."""
         if getattr(self._model, "G", None) is None:
@@ -57,6 +59,8 @@ class Controller:
         self._view.lista_visualizzazione_2.controls.clear()
         self._view.lista_visualizzazione_2.controls.append(ft.Text(f"Archi < {soglia}: {minori}, Archi > {soglia}: {maggiori}"))
         self._view.page.update()
+
+
 
     """Implementare la parte di ricerca del cammino minimo"""
     def handle_cammino_minimo(self, e):

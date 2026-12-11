@@ -8,6 +8,7 @@ class Model:
         """Definire le strutture dati utili"""
         self.G = nx.Graph()
 
+
     def build_weighted_graph(self, year: int):
         """
         Costruisce il grafo pesato dei magazzini considerando solo le rotte con campo `anno` <= year passato

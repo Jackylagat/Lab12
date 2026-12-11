@@ -55,7 +55,6 @@ class View:
         # --- Layout della pagina ---
         self.page.add(
             self.toggle_cambia_tema,
-
             # Sezione 1
             self.txt_titolo,
             ft.Divider(),

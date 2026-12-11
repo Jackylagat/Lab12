@@ -6,8 +6,10 @@ class Magazzino:
     nome : str
     citta : str
 
+
     def __str__(self):
         return f"[{self.id}] {self.nome} ({self.citta})"
+
 
     def __hash__(self):
         return hash(self.id)
