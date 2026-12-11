@@ -1,9 +1,4 @@
-from idlelib import query
-
-from anyio.streams import buffered
-
 from model.magazzino import Magazzino
-from model.rotta import Rotta
 from database.DB_connect import DBConnect
 
 class DAO:
